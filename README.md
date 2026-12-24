@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**404turkh/404turkh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌸 Welcome to my little corner of GitHub
 
-Here are some ideas to get you started:
+# 404turkh ♡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Just a developer who loves creating things.*
+
+<sub>✦ building little things, one line at a time ✦</sub>
+
+<br><br>
+
+### ♡ Tools & Languages
+
+<img src="https://skillicons.dev/icons?i=swift,c,rust,linux,git&theme=dark" alt="Swift, C, Rust, Linux and Git" />
+
+<br>
+
+<sub>୨୧ Thanks for stopping by! ୨୧</sub>
+
+</div>
