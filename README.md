@@ -1,21 +1,37 @@
 <div align="center">
 
-### 🌸 Welcome to my little corner of GitHub
+<img src="https://raw.githubusercontent.com/ZekaiDev/anime-reaction-gif/main/wave/1.gif" width="155" alt="Anime character waving hello" />
 
-# 404turkh ♡
+<h2>Welcome to my little corner</h2>
 
-*Just a developer who loves creating things.*
+<h1>404turkh</h1>
 
-<sub>✦ building little things, one line at a time ✦</sub>
-
-<br><br>
-
-### ♡ Tools & Languages
-
-<img src="https://skillicons.dev/icons?i=swift,c,rust,linux,git&theme=dark" alt="Swift, C, Rust, Linux and Git" />
+<p><i>Just a developer who loves creating things.</i></p>
 
 <br>
 
-<sub>୨୧ Thanks for stopping by! ୨୧</sub>
+<h3>Tools & Languages</h3>
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" width="38" height="38" alt="Swift" title="Swift" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/objectivec/objectivec-plain.svg" width="38" height="38" alt="Objective-C" title="Objective-C" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="38" height="38" alt="C" title="C" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="38" height="38" alt="Rust" title="Rust" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="38" height="38" alt="Go" title="Go" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="38" height="38" alt="Shell" title="Shell" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="38" height="38" alt="Linux" title="Linux" />
+</p>
+
+<sub>Thanks for stopping by.</sub>
 
 </div>
