@@ -6,7 +6,7 @@
 
 <h1>404turkh</h1>
 
-<p><i>Just a developer who loves creating things.</i></p>
+<p><i>Just a developer who loves making things.</i></p>
 
 <br>
 
